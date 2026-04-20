@@ -22,7 +22,7 @@ Traditional virtual screening methods can be computationally expensive when appl
 ## Installation
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/rjrushi0803/ALScreen.git
 cd ALScreen
 conda env create -f environment.yml
 conda activate ALScreen
