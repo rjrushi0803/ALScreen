@@ -1,0 +1,96 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+*.ipynb
+.ipynb_checkpoints/
+
+# ===========================
+# Model Files & Checkpoints
+# ===========================
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.safetensors
+
+# ===========================
+# Serialized / Pickled Objects
+# ===========================
+*.pkl
+*.pickle
+*.joblib
+
+# ===========================
+# Data Files (large datasets)
+# ===========================
+*.parquet
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+!user_guide.md
+
+# ===========================
+# LMDB Databases
+# ===========================
+*.mdb
+*.lmdb
+data/*
+# ===========================
+# Log Files
+# ===========================
+*.log
+*.logs
+logs/
+logs2/
+nohup.out
+*.out
+
+# ===========================
+# Images / Plots
+# ===========================
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS Generated
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Virtual Environments
+# ===========================
+venv/
+env/
+.env
+.venv/
+conda-env/
